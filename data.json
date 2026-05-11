@@ -1,0 +1,101 @@
+{
+  "djs": [
+    {
+      "id": "dj1",
+      "name": "DJ ASH",
+      "location": "BATLAGUNDU, Tamil Nadu",
+      "phone": "+91 76049 73059",
+      "whatsapp": "+91 76049 73059",
+      "genres": [
+        "EDM",
+        "Hip-Hop",
+        "Trap"
+      ],
+      "rating": 4.9,
+      "events": 320,
+      "price": "\u20b95,000",
+      "available": true,
+      "color": "#ff3c00",
+      "bio": "Premier EDM & Hip-Hop DJ with 8+ years of experience rocking stages across Tamil Nadu.",
+      "image": "/uploads/images/c9a5ab9a_Gemini_Generated_Image_6ebu1z6ebu1z6ebu.png"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg1",
+      "name": "STARTER SPARK",
+      "price": "\u20b915000",
+      "duration": "3 Hours",
+      "features": [
+        "1 DJ",
+        "Basic Sound System",
+        "Wired Mic",
+        "Music Library Access",
+        "Setup & Breakdown"
+      ],
+      "popular": true,
+      "color": "#ff3c00"
+    },
+    {
+      "id": "pkg2",
+      "name": "NEON NIGHT",
+      "price": "\u20b920000",
+      "duration": "5 Hours",
+      "features": [
+        "1 Premium DJ",
+        "Pro Sound System",
+        "LED Lighting",
+        "Wireless Mics x2",
+        "Smoke Machine",
+        "Custom Playlist",
+        "Setup & Breakdown"
+      ],
+      "popular": true,
+      "color": "#ffd700"
+    },
+    {
+      "id": "pkg3",
+      "name": "INFERNO ELITE",
+      "price": "\u20b935,000",
+      "duration": "8 Hours",
+      "features": [
+        "2 DJs",
+        "Concert Sound System",
+        "Full LED Stage Lighting",
+        "Wireless Mics x4",
+        "Smoke + Confetti",
+        "Laser Show",
+        "Live Mixing",
+        "Custom Branding",
+        "Setup & Breakdown"
+      ],
+      "popular": true,
+      "color": "#ff0080"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_1778516128130",
+      "name": "MARRIAGE ",
+      "date": "2026-05-27",
+      "venue": "MADURAI",
+      "lineup": "",
+      "tickets": "\u20b95000",
+      "status": "upcoming",
+      "link": "#"
+    }
+  ],
+  "bookings": [],
+  "gallery": [],
+  "settings": {
+    "brand_name": "DJ ASH",
+    "phone": "+91 76049 73059",
+    "whatsapp": "917604973059",
+    "email": "booking@djash.in",
+    "location": "Batlagundu, Tamil Nadu",
+    "map_url": "https://maps.google.com/?q=Batlagundu,Tamil+Nadu",
+    "tagline": "TURNING EVENTS INTO EXPERIENCES SINCE 2024"
+  },
+  "bg_music": "/uploads/audio/Jana_Nayagan_-_Raavana_Mavandaa_Lyrical___Thalapathy_Vijay___Pooja_Hegde___H_Vinoth___Anirudh___KVN.mp3",
+  "banner_image": "/uploads/banners/02c720d7-b2ad-49fc-b9b8-b13d5ab3c12d.jpg"
+}
